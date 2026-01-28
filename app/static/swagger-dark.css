@@ -1,0 +1,187 @@
+ /* Industrial Dark skin for Swagger UI */
+
+:root{
+  --bg: #070a0f;
+  --panel: #0c121b;
+  --panel2: #0e1724;
+  --text: #e8f0fb;
+  --muted: #97a7bd;
+  --line: rgba(255,255,255,.10);
+  --shadow: rgba(0,0,0,.55);
+
+  --get: #22c55e;
+  --post: #3b82f6;
+  --warn: #fbbf24;
+  --bad: #ff4d4d;
+
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --ui: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+html, body{
+  background: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: var(--ui) !important;
+}
+
+/* Topbar */
+.swagger-ui .topbar{
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: 0 16px 50px var(--shadow) !important;
+}
+.swagger-ui .topbar a{
+  filter: none !important;
+}
+.swagger-ui .topbar .link{
+  color: var(--text) !important;
+}
+.swagger-ui .topbar .download-url-wrapper input[type=text]{
+  background: rgba(255,255,255,.03) !important;
+  border: 1px solid var(--line) !important;
+  color: var(--text) !important;
+  border-radius: 12px !important;
+}
+.swagger-ui .topbar .download-url-wrapper .download-url-button{
+  background: rgba(255,255,255,.04) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  color: var(--text) !important;
+}
+
+/* Main containers */
+.swagger-ui .wrapper,
+.swagger-ui{
+  background: transparent !important;
+}
+.swagger-ui .info{
+  background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015)) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 18px !important;
+  padding: 18px !important;
+  box-shadow: 0 26px 90px var(--shadow) !important;
+}
+.swagger-ui .info .title{
+  color: var(--text) !important;
+  font-weight: 900 !important;
+  letter-spacing: .2px !important;
+}
+.swagger-ui .info .title small{
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 999px !important;
+  color: var(--muted) !important;
+}
+.swagger-ui .info p, .swagger-ui .info li, .swagger-ui .info a{
+  color: var(--muted) !important;
+}
+
+/* Operation blocks */
+.swagger-ui .opblock{
+  background: rgba(255,255,255,.02) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 18px 60px var(--shadow) !important;
+}
+.swagger-ui .opblock .opblock-summary{
+  border-bottom: 1px dashed var(--line) !important;
+}
+.swagger-ui .opblock .opblock-summary-description,
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-operation-id{
+  color: var(--text) !important;
+}
+.swagger-ui .opblock-tag{
+  color: var(--text) !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+.swagger-ui .opblock-tag:hover{
+  background: rgba(255,255,255,.02) !important;
+}
+
+/* Method color tuning */
+.swagger-ui .opblock.opblock-get{
+  border-left: 4px solid rgba(34,197,94,.85) !important;
+}
+.swagger-ui .opblock.opblock-post{
+  border-left: 4px solid rgba(59,130,246,.85) !important;
+}
+.swagger-ui .opblock.opblock-delete{
+  border-left: 4px solid rgba(255,77,77,.85) !important;
+}
+.swagger-ui .opblock.opblock-put{
+  border-left: 4px solid rgba(251,191,36,.85) !important;
+}
+
+.swagger-ui .opblock .opblock-summary-method{
+  border-radius: 12px !important;
+  font-family: var(--mono) !important;
+  letter-spacing: .4px !important;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary-method{ background: rgba(34,197,94,.9) !important; }
+.swagger-ui .opblock.opblock-post .opblock-summary-method{ background: rgba(59,130,246,.9) !important; }
+.swagger-ui .opblock.opblock-put .opblock-summary-method{ background: rgba(251,191,36,.95) !important; color:#101317 !important; }
+.swagger-ui .opblock.opblock-delete .opblock-summary-method{ background: rgba(255,77,77,.9) !important; }
+
+/* Buttons & inputs */
+.swagger-ui .btn{
+  border-radius: 14px !important;
+  border: 1px solid var(--line) !important;
+  background: rgba(255,255,255,.04) !important;
+  color: var(--text) !important;
+  box-shadow: none !important;
+}
+.swagger-ui .btn:hover{
+  background: rgba(255,255,255,.07) !important;
+}
+.swagger-ui input, .swagger-ui select, .swagger-ui textarea{
+  background: rgba(255,255,255,.03) !important;
+  border: 1px solid var(--line) !important;
+  color: var(--text) !important;
+  border-radius: 12px !important;
+}
+.swagger-ui .parameters-col_name,
+.swagger-ui .parameter__name,
+.swagger-ui .parameter__type,
+.swagger-ui .response-col_status,
+.swagger-ui .response-col_description{
+  color: rgba(232,240,251,.88) !important;
+}
+.swagger-ui .table-container{
+  background: rgba(0,0,0,.15) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 16px !important;
+}
+
+/* Code blocks */
+.swagger-ui .highlight-code,
+.swagger-ui pre{
+  background: rgba(0,0,0,.28) !important;
+  border: 1px solid rgba(255,255,255,.08) !important;
+  border-radius: 16px !important;
+  color: var(--text) !important;
+  font-family: var(--mono) !important;
+}
+.swagger-ui .model-box{
+  background: rgba(0,0,0,.18) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 16px !important;
+}
+
+/* Remove harsh whites */
+.swagger-ui .scheme-container{
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Small polish */
+.swagger-ui svg{ filter: brightness(1.05); }
+.swagger-ui .markdown code{
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.08) !important;
+  border-radius: 10px !important;
+  padding: 2px 6px !important;
+  color: rgba(232,240,251,.95) !important;
+  font-family: var(--mono) !important;
+}

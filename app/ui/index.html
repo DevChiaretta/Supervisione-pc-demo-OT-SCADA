@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Supervisione PC – Demo (OT/SCADA)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">⛭</div>
+      <div>
+        <div class="title">Supervisione PC – Demo (OT/SCADA)</div>
+        <div class="subtitle">HMI/SCADA light · Fake PLC · FastAPI</div>
+      </div>
+    </div>
+    <div class="status-mini" id="backendStatus">Backend: …</div>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <div class="card-header">
+        <h2>PLC Snapshot</h2>
+        
+<section class="card">
+  <div class="card-header">
+    <h2>PLC Snapshot</h2>
+
+    <div class="right-tools">
+      <div class="backend-dot" id="backendDot"></div>
+      <div class="badge init" id="qualityBadge">INIT</div>
+    </div>
+  </div>
+
+  <div class="traffic">
+    <div class="lamp red" id="lampRed" title="BAD"></div>
+    <div class="lamp yellow" id="lampYellow" title="INIT"></div>
+    <div class="lamp green" id="lampGreen" title="OK"></div>
+    <div class="traffic-label mono" id="qualityLabel">INIT</div>
+  </div>
+
+  <div class="kv">
+    <div class="k">Value</div>
+    <div class="v mono" id="plcValue">—</div>
+
+    <div class="k">Timestamp</div>
+    <div class="v mono" id="plcTs">—</div>
+
+    <div class="k">Last error</div>
+    <div class="v mono" id="plcErr">—</div>
+  </div>
+
+  <div class="spark">
+    <div class="spark-head">
+      <div class="k">Trend (last 30)</div>
+      <div class="pill">canvas</div>
+    </div>
+    <canvas id="sparkline" width="640" height="90"></canvas>
+  </div>
+
+  <div class="actions">
+    <button id="btnReset" class="btn danger">Reset error</button>
+    <button id="btnStop" class="btn ghost">Stop PLC</button>
+    <button id="btnStart" class="btn">Start PLC</button>
+  </div>
+
+  <div class="hint mono" id="snapshotHint">Polling snapshot: 1s</div>
+</section>
+
+
+    <section class="card wide">
+      <div class="card-header">
+        <h2>Operator Log</h2>
+        <div class="pill">UI events</div>
+      </div>
+      <pre class="log mono" id="uiLog"></pre>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    Tip: apri <span class="chip">/docs</span> per Swagger · UI servita da FastAPI su <span class="chip">/ui/</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
